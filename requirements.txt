@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langchain-neo4j
+langchain-experimental
+langchain-text-splitters
+langchain-community
+langchain-groq
+fastembed
+neo4j
+python-dotenv
+pydantic
