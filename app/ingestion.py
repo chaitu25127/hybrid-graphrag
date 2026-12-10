@@ -1,11 +1,16 @@
 from pathlib import Path
+
 from langchain_core.documents import Document
 
-POLICY_DIR = Path("data/policies")
+POLICY_DIR = Path(__file__).resolve().parents[1] / "data" / "policies"
 
 def load_documents():
 
     documents = []
+
+    if not POLICY_DIR.is_dir():
+        print(f"Policy directory not found: {POLICY_DIR}")
+        return documents
 
     for file_path in POLICY_DIR.glob("*.txt"):
 
