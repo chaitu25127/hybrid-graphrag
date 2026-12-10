@@ -1,0 +1,77 @@
+# LV-002: Leave and Attendance Policy
+
+**Company:** Nexora Technologies Pvt. Ltd.  
+**Policy ID:** LV-002  
+**Version:** 1.0  
+**Effective Date:** 1 January 2026  
+**Department:** Human Resources
+
+## 1. Purpose
+
+This policy defines employee leave entitlements, leave application procedures, attendance requirements and leave approval responsibilities.
+
+## 2. Eligibility
+
+2.1 Permanent employees who have successfully completed probation are eligible for annual paid leave.
+
+2.2 Permanent employees undergoing probation are eligible for sick leave but are not eligible for annual paid leave.
+
+2.3 Contract employees and interns are governed by their respective employment agreements.
+
+## 3. Annual Leave
+
+3.1 Eligible permanent employees receive 18 days of annual paid leave per calendar year.
+
+3.2 Annual leave must be requested at least seven calendar days before the intended leave date.
+
+3.3 Annual leave requires approval from the employee's reporting manager.
+
+3.4 Annual leave cannot be considered approved until the reporting manager confirms approval through the company's HR system.
+
+3.5 Unused annual leave may be carried forward up to a maximum of five days into the next calendar year.
+
+## 4. Sick Leave
+
+4.1 All permanent employees, including employees undergoing probation, receive 12 days of sick leave per calendar year.
+
+4.2 Employees must inform their reporting manager as soon as reasonably possible when taking sick leave.
+
+4.3 Medical documentation may be requested for sick leave exceeding two consecutive working days.
+
+4.4 Sick leave approval must be recorded in the HR system.
+
+## 5. Emergency Leave
+
+5.1 Employees may request emergency leave in unexpected situations.
+
+5.2 Employees must notify their reporting manager as soon as possible.
+
+5.3 Emergency leave is subject to manager approval and the employee's available leave balance.
+
+## 6. Attendance Violations
+
+6.1 Employees must record attendance through the company's attendance management system.
+
+6.2 Absence without approved leave or proper notification is classified as unauthorized absence.
+
+6.3 Three unauthorized absences within a rolling 30-day period trigger an HR review.
+
+6.4 Repeated attendance violations may lead to disciplinary proceedings under HR-001.
+
+## 7. Leave During Notice Period
+
+7.1 Employees serving their notice period must obtain reporting manager approval before taking leave.
+
+7.2 Leave approval during the notice period is not automatic.
+
+7.3 Approved leave does not automatically extend the notice period. Any adjustment must be communicated and documented by HR.
+
+## 8. Approval Authority
+
+Reporting managers approve or reject leave requests.
+
+The HR department maintains leave records and resolves policy interpretation disputes.
+
+**Related Policy:** HR-001 Human Resources and Employment Policy.
+
+**End of Policy LV-002**

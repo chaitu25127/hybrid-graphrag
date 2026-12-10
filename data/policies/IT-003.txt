@@ -1,0 +1,79 @@
+# IT-003: Remote Work and Information Security Policy
+
+**Company:** Nexora Technologies Pvt. Ltd.  
+**Policy ID:** IT-003  
+**Version:** 1.0  
+**Effective Date:** 1 January 2026  
+**Department:** IT and Human Resources
+
+## 1. Purpose
+
+This policy establishes remote working eligibility, approval procedures, employee responsibilities and information-security requirements.
+
+## 2. Remote Work Eligibility
+
+2.1 Permanent employees who have completed their six-month probation period may request remote work.
+
+2.2 Employees undergoing probation are not eligible for regular remote work arrangements.
+
+2.3 Contract employees may work remotely only when explicitly permitted by their employment agreement and approved by their project manager.
+
+2.4 Interns must obtain written approval from both their reporting manager and the HR department before working remotely.
+
+## 3. Remote Work Approval
+
+3.1 Eligible permanent employees may request up to two remote working days per week.
+
+3.2 Employees must submit remote work requests at least two working days in advance.
+
+3.3 All remote work arrangements require reporting manager approval.
+
+3.4 Approval must be recorded in the company's HR system.
+
+3.5 Managers may reject remote work requests based on business requirements, operational needs or employee performance.
+
+## 4. Working Hours and Attendance
+
+4.1 Remote employees must follow the standard working hours specified in HR-001.
+
+4.2 Employees working remotely must remain available during normal business hours.
+
+4.3 Remote employees must record attendance through the company's attendance management system.
+
+4.4 Remote work does not remove the employee's obligation to comply with the Leave and Attendance Policy LV-002.
+
+## 5. Information Security
+
+5.1 Employees must access company resources through the company-approved VPN.
+
+5.2 Multi-factor authentication (MFA) must be enabled when accessing company systems.
+
+5.3 Employees must not share company credentials with other individuals.
+
+5.4 Confidential company documents must only be stored in company-approved storage systems.
+
+5.5 Public Wi-Fi must not be used to access confidential company resources unless protected by the company-approved VPN.
+
+5.6 Lost or stolen company devices must be reported to the IT department within one hour of discovery.
+
+5.7 Employees must not transfer confidential company information to personal email accounts or unauthorized cloud storage.
+
+## 6. Violations
+
+6.1 Violations of information-security requirements may result in access restrictions and disciplinary proceedings.
+
+6.2 Serious violations must be escalated to the IT security team and HR department.
+
+6.3 Disciplinary procedures are governed by HR-001.
+
+## 7. Policy Authority
+
+The IT department manages technical security controls.
+
+The HR department manages employee eligibility and policy interpretation.
+
+Reporting managers approve remote work requests.
+
+**Related Policies:** HR-001 Human Resources and Employment Policy; LV-002 Leave and Attendance Policy.
+
+**End of Policy IT-003**

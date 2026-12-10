@@ -1,0 +1,73 @@
+# HR-001: Human Resources and Employment Policy
+
+**Company:** Nexora Technologies Pvt. Ltd.  
+**Policy ID:** HR-001  
+**Version:** 1.0  
+**Effective Date:** 1 January 2026  
+**Department:** Human Resources
+
+## 1. Purpose
+
+This policy establishes the employment conditions, employee classifications, working hours, probation requirements and disciplinary procedures applicable to employees of Nexora Technologies Pvt. Ltd.
+
+## 2. Employee Classification
+
+The company recognizes three categories of employees:
+
+- Permanent Employees: Employees hired under a regular employment contract.
+- Contract Employees: Employees hired for a fixed duration or specific project.
+- Interns: Individuals hired for temporary training and practical experience.
+
+Unless explicitly stated otherwise, benefits applicable to permanent employees do not automatically apply to contract employees or interns.
+
+## 3. Probation Period
+
+3.1 All newly recruited permanent employees must complete a probation period of six months.
+
+3.2 During probation, employees are evaluated based on performance, attendance, conduct and assigned responsibilities.
+
+3.3 The HR department may extend probation by up to three months with written justification.
+
+3.4 Employees on probation are eligible for sick leave but are not eligible for annual paid leave.
+
+3.5 Permanent employment confirmation must be communicated through an official HR confirmation letter.
+
+## 4. Working Hours
+
+4.1 Standard working hours are 9:00 AM to 6:00 PM, Monday through Friday.
+
+4.2 Employees must complete eight working hours per day, excluding the lunch break.
+
+4.3 Employees must record attendance through the company's attendance management system.
+
+4.4 Repeated unauthorized absences may result in disciplinary action.
+
+## 5. Notice Period and Resignation
+
+5.1 Permanent employees must provide 30 calendar days' written notice when resigning.
+
+5.2 Contract employees must follow the notice conditions specified in their individual employment agreements.
+
+5.3 Employees must complete assigned handover responsibilities before their final working day.
+
+5.4 During the notice period, employees remain subject to attendance, leave and information-security requirements.
+
+## 6. Disciplinary Action
+
+The company may initiate disciplinary proceedings for:
+
+- Unauthorized absence.
+- Repeated attendance violations.
+- Disclosure of confidential company information.
+- Misuse of company devices.
+- Violation of approved IT security procedures.
+
+Disciplinary action may include a written warning, suspension or termination, subject to company procedures and applicable law.
+
+## 7. Policy Authority
+
+The HR department is responsible for interpreting and administering this policy.
+
+Where another company policy provides more specific requirements, the specific policy must also be considered.
+
+**End of Policy HR-001**
