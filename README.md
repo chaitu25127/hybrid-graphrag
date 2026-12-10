@@ -1,29 +1,29 @@
 # Hybrid GraphRAG
 
-A Jupyter notebook that builds a hybrid retrieval system over Neo4j: graph-based entity/relationship
-extraction combined with vector and full-text search. Chat runs on the Groq free tier and embeddings
-run locally, so no paid API is required.
+A hybrid retrieval system over Neo4j: graph-based entity/relationship extraction combined with vector
+search. Chat runs on the Google Gemini free tier and embeddings run locally, so no paid API is
+required.
 
-## What is in the notebook
+## What is in the project
 
-`Hybrid-GraphRag.ipynb` is organised in sections:
+`app/` is organised in modules:
 
-1. **Config** — loads credentials from `.env` and validates that nothing is missing.
-2. **Imports** — LangChain, LangChain-Neo4j and Pydantic imports.
-3. **Database check** — creates the Neo4j database if it does not exist yet.
-4. **Models and graph connection** — Groq chat model, local FastEmbed embeddings, and a `Neo4jGraph`
-   connection with schema refresh.
-5. **Corpus** — three ~600-word business-policy documents as LangChain `Document` objects, each with
-   `title`, `source` and `domain` metadata:
-   - MedFridge ↔ NordicCare — pharma cold-chain distribution (`pharma`)
-   - HelioStack ↔ Acme — enterprise SaaS service levels (`saas`)
-   - Fobco ↔ RhineChem — trade finance letter of credit (`trade-finance`)
+1. **`config.py`** — loads credentials from `.env`, validates that nothing is missing, and builds the
+   Gemini chat model plus local embeddings.
+2. **`ingestion.py` / `chunkings.py`** — loads the policy corpus and splits it into chunks.
+3. **`embeddings.py`** — stores chunks in the local Chroma vector store.
+4. **`graph_builder.py`** — extracts entities/relationships into Neo4j and serves `graph_search`.
+5. **`hybrid_retriever.py` / `qa_chain.py`** — combines vector + graph context and answers questions.
+6. **Corpus** — business-policy documents in `data/policies`:
+   - HR-001 — employment, probation and notice periods (`HR-001`)
+   - IT-003 — remote work and information security (`IT-003`)
+   - LV-002 — leave and attendance (`LV-002`)
 
 ## Prerequisites
 
 - Python 3.12 with the packages in `requirements.txt`
 - Neo4j 2026.x (or 5.x) running locally, with the **APOC** plugin installed and enabled
-- A free Groq API key — https://console.groq.com/keys
+- A free Google Gemini API key — https://aistudio.google.com/api-keys
 
 ## Setup
 
@@ -35,14 +35,10 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Create a `.env` file from the template and fill it in:
-
-```bash
-copy .env.example .env          # Windows
-```
+Create a `.env` file in the repo root and fill it in:
 
 ```ini
-GROQ_API_KEY=gsk_...
+GOOGLE_API_KEY=...
 NEO4J_URI=neo4j://127.0.0.1:7687
 NEO4J_USERNAME=neo4j
 NEO4J_PASSWORD=your-password
@@ -51,11 +47,18 @@ NEO4J_DATABASE=hybrid-graphrag-demo
 
 ## Running
 
-Open `Hybrid-GraphRag.ipynb` and run the cells from top to bottom.
+From the repo root:
 
-- Chat model: `openai/gpt-oss-120b` on Groq. Other models available on Groq can be used by changing
-  the `model` argument in the models cell.
-- Embeddings: `BAAI/bge-small-en-v1.5` via FastEmbed (384 dimensions, downloaded once and cached
+```bash
+python -m app.main
+```
+
+`python app/main.py` also works. The script indexes `data/policies`, builds the Neo4j knowledge
+graph, then answers questions from the terminal (type `exit` to quit).
+
+- Chat model: `gemini-3.5-flash-lite` (Gemini free tier). `gemini-2.5-flash` is retired for new API
+  keys, so use a current model when changing the `model` argument in `app/config.py`.
+- Embeddings: `sentence-transformers/all-MiniLM-L6-v2` (384 dimensions, downloaded once and cached
   locally). No OpenAI key is required.
 
 ## Security notes
